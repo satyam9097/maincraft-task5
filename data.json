@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Bluetooth Headphones",
+    "price": 2499,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
+    "description": "Premium wireless headphones with active noise cancellation, 30-hour battery life, and crystal-clear sound quality. Perfect for music lovers and professionals."
+  },
+  {
+    "id": 2,
+    "name": "Smart Fitness Watch",
+    "price": 3999,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+    "description": "Advanced fitness tracker with heart rate monitoring, GPS, sleep tracking, and 7-day battery life. Water-resistant up to 50 meters."
+  },
+  {
+    "id": 3,
+    "name": "Men's Classic Cotton Shirt",
+    "price": 1299,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400",
+    "description": "Premium cotton shirt with perfect fit and finish. Machine washable, wrinkle-resistant fabric. Available in multiple colors."
+  },
+  {
+    "id": 4,
+    "name": "Running Sports Shoes",
+    "price": 3499,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+    "description": "Lightweight running shoes with advanced cushioning technology. Breathable mesh upper for maximum comfort during workouts."
+  },
+  {
+    "id": 5,
+    "name": "Portable Bluetooth Speaker",
+    "price": 1999,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400",
+    "description": "Compact waterproof speaker with powerful 360° sound. 12-hour battery life with USB-C charging. Perfect for outdoor adventures."
+  },
+  {
+    "id": 6,
+    "name": "Leather Wallet",
+    "price": 899,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400",
+    "description": "Genuine leather wallet with RFID protection. Multiple card slots and bill compartments. Slim design that fits in any pocket."
+  },
+  {
+    "id": 7,
+    "name": "Wireless Gaming Mouse",
+    "price": 1799,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91d51a437?w=400",
+    "description": "High-precision gaming mouse with 16000 DPI sensor. Programmable buttons and customizable RGB lighting. 70-hour battery life."
+  },
+  {
+    "id": 8,
+    "name": "Denim Jacket",
+    "price": 2499,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=400",
+    "description": "Classic denim jacket with modern fit. Premium quality wash and distressed details. Perfect for casual outings."
+  },
+  {
+    "id": 9,
+    "name": "USB-C Hub Adapter",
+    "price": 1499,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1625723044792-44de16ccb4e9?w=400",
+    "description": "7-in-1 USB-C hub with HDMI, USB 3.0, SD card reader, and power delivery. Compact aluminum design for easy portability."
+  },
+  {
+    "id": 10,
+    "name": "Sunglasses",
+    "price": 999,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400",
+    "description": "UV400 protection sunglasses with polarized lenses. Lightweight frame with spring hinges for comfortable fit."
+  },
+  {
+    "id": 11,
+    "name": "Tablet Stand",
+    "price": 799,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?w=400",
+    "description": "Adjustable tablet stand with 360° rotation. Aluminum construction with non-slip base. Perfect for watching movies or video calls."
+  },
+  {
+    "id": 12,
+    "name": "Casual T-Shirt Pack",
+    "price": 999,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+    "description": "Pack of 3 premium cotton t-shirts. Comfortable fit with reinforced collar. Machine washable and shrink-resistant."
+  },
+  {
+    "id": 13,
+    "name": "Wireless Charger",
+    "price": 899,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1586816879360-004f5b0c51e5?w=400",
+    "description": "Fast wireless charging pad with 15W output. LED indicator and foreign object detection. Compatible with all Qi-enabled devices."
+  },
+  {
+    "id": 14,
+    "name": "Formal Trousers",
+    "price": 1899,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400",
+    "description": "Slim fit formal trousers with perfect crease. Wrinkle-resistant fabric with stretch comfort. Ideal for office wear."
+  },
+  {
+    "id": 15,
+    "name": "Mechanical Keyboard",
+    "price": 4999,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=400",
+    "description": "RGB mechanical keyboard with Cherry MX switches. Programmable macros and dedicated media keys. Aircraft-grade aluminum frame."
+  },
+  {
+    "id": 16,
+    "name": "Backpack",
+    "price": 1599,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400",
+    "description": "Stylish backpack with laptop compartment. Water-resistant material with USB charging port. Multiple organizational pockets."
+  },
+  {
+    "id": 17,
+    "name": "Webcam HD",
+    "price": 2999,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1587826080692-f439cd0b70da?w=400",
+    "description": "Full HD webcam with autofocus and noise-canceling microphone. Plug and play with universal compatibility. Great for video calls."
+  },
+  {
+    "id": 18,
+    "name": "Sneakers",
+    "price": 2799,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=400",
+    "description": "Comfortable sneakers with memory foam insole. Breathable mesh upper with stylish design. Perfect for daily wear."
+  },
+  {
+    "id": 19,
+    "name": "Power Bank 20000mAh",
+    "price": 1299,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=400",
+    "description": "High-capacity power bank with 20000mAh. Dual USB output with fast charging support. LED indicator and compact design."
+  },
+  {
+    "id": 20,
+    "name": "Belt",
+    "price": 599,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400",
+    "description": "Genuine leather belt with classic buckle. Adjustable size with precision holes. Perfect complement to formal wear."
+  },
+  {
+    "id": 21,
+    "name": "Smart LED Bulb",
+    "price": 499,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1565814636199-ae8133055c1c?w=400",
+    "description": "WiFi smart bulb with 16 million colors. Voice control compatible with Alexa and Google Assistant. Schedule and dimming features."
+  },
+  {
+    "id": 22,
+    "name": "Dress",
+    "price": 2299,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400",
+    "description": "Elegant dress with premium fabric. Perfect for parties and formal events. Available in multiple sizes."
+  },
+  {
+    "id": 23,
+    "name": "External SSD 1TB",
+    "price": 7999,
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56a16e1?w=400",
+    "description": "Portable SSD with 1TB storage and 1050MB/s read speed. Compact and rugged design with password protection."
+  },
+  {
+    "id": 24,
+    "name": "Handbag",
+    "price": 1899,
+    "category": "fashion",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400",
+    "description": "Stylish handbag with multiple compartments. Premium quality with adjustable strap. Perfect for office and casual use."
+  }
+]
